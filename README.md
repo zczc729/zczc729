@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Minseok Shin 👋</h1>
+<h1 align="center">Hi, I'm Minsug Shin 👋</h1>
 
 <p align="center">
 AI Backend Developer | RAG & Information Retrieval
@@ -133,5 +133,7 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=zczc729&layo
 
 # 📫 Contact
 
+- E-mail : zczc729@naver.com
 - GitHub : https://github.com/zczc729
 - Velog : https://velog.io/@zczc729
+  
