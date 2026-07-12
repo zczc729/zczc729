@@ -32,7 +32,7 @@ LLM의 성능은 **좋은 Retrieval**에서 시작된다고 생각합니다.
 | **AI / NLP** | PyTorch · Hugging Face Transformers · Sentence Transformers |
 | **Information Retrieval** | BM25 · Dense Retrieval · Hybrid Search (RRF) · Cross-Encoder Re-ranking |
 | **Data** | Pandas · NumPy |
-| **Backend** | Flask |
+| **Backend** | Flask · Django | 
 | **Tools** | Git · GitHub · Jupyter Notebook |
 
 ---
