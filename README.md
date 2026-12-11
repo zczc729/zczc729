@@ -14,7 +14,7 @@ Python을 기반으로 Text-to-SQL, RAG, AI Agent 시스템을 개발하며,
 
 ## Selected Projects
 
-### GameOps Copilot
+### [GameOps Copilot](https://github.com/zczc729/gameops-copilot)
 
 **Text-to-SQL과 RAG를 통합한 게임 운영 분석 AI Agent**
 
@@ -79,7 +79,7 @@ Python을 기반으로 Text-to-SQL, RAG, AI Agent 시스템을 개발하며,
 
 **Tech Stack:** Python · LangChain · ChromaDB · Jina Embeddings v3 · BM25 · BGE/GTE Reranker
 
-[Legal RAG Repository](https://github.com/zczc729/RAG_ChatBot) · [Hybrid Search Experiment](https://github.com/zczc729/Hybrid_Search)
+[Legal RAG Repository](https://github.com/zczc729/legal-rag) · [Hybrid Search Experiment](https://github.com/zczc729/legal-rag-hybrid-search))
 
 ---
 
