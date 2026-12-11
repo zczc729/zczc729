@@ -49,7 +49,7 @@ Python을 기반으로 Text-to-SQL, RAG, AI Agent 시스템을 개발하며,
 성능을 정량적으로 비교하는 Retrieval Benchmark입니다.
 
 - 공개 문서 6개, 1,833개 청크 기반 평가 환경 구축
-- 평가 질의 30개 및 Gold Label 설계
+- 평가 질의 30개 및 Gold Label 설계 · 직접 근거 질의–청크 쌍 61개(고유 청크 17개, Relevance ≥ 2)
 - Dense · BM25 · Hybrid Search · Reranking 구성 8종 비교
 - 검색 순위 평가 및 질의별 실패 사례 분석
 
@@ -58,7 +58,7 @@ Python을 기반으로 Text-to-SQL, RAG, AI Agent 시스템을 개발하며,
 | Best nDCG@10 | **0.8757** |
 | Improvement over BM25 | **32.0%** |
 
-**Tech Stack:** Python · BGE-M3 · Jina Embeddings v3 · BM25 · RRF · BGE Reranker
+**Tech Stack:** Python · BGE-M3 · Jina Embeddings v3 · BM25 · 3-way RRF(BM25·Jina-v3·BGE-M3) · `BAAI/bge-reranker-v2-m3`
 
 ---
 
@@ -66,15 +66,15 @@ Python을 기반으로 Text-to-SQL, RAG, AI Agent 시스템을 개발하며,
 
 **국내 법령 기반 RAG 시스템 및 검색 방식 개선 실험**
 
-`2025.07 – 2026.04` · `Personal Project`
+`초기 2025.02–03 · 후속 2026.04–05` · `Personal Project`
 
 국내 법령 문서의 조문 단위 인덱싱 및 근거 기반 답변 생성 시스템을
 구축하고, 도로교통 관련 법령을 대상으로 Hybrid Search를 실험했습니다.
 
 - 원본 법령 PDF 5,832개 기반 데이터 선별 및 전처리
 - 법령 PDF 5,402개에서 160,730개 청크 인덱싱
-- 단순·복합 질의 40문항 기반 초기 RAG 평가
-- Dense · BM25 · RRF · Reranking 검색 방식 비교
+- 초기 40문항 평가 · 별도 PDF 5,397개·120,730개 청크 스냅샷에서 Jina-v3 Dense + BGE Reranker
+- 후속 도로교통법 Hybrid Search · PDF 3개·553개 청크에서 Jina-v3 + BM25 + RRF + GTE Reranker
 - 검색 실패 및 LLM 조문 오인용 사례 분석
 
 **Tech Stack:** Python · LangChain · ChromaDB · Jina Embeddings v3 · BM25 · BGE/GTE Reranker
